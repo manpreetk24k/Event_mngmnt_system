@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary-50: #fdf8f0;
+  --color-primary-100: #f9edda;
+  --color-primary-200: #f2d7b0;
+  --color-primary-300: #e9bb7d;
+  --color-primary-400: #e0a05e;
+  --color-primary-500: #d4863a;
+  --color-primary-600: #c26d2f;
+  --color-primary-700: #a15429;
+  --color-primary-800: #834427;
+  --color-primary-900: #6b3923;
+  --color-primary-950: #3a1c10;
+
+  --color-warm-50: #fefaf5;
+  --color-warm-100: #fdf3e7;
+  --color-warm-200: #fae4c8;
+  --color-warm-300: #f5ce9e;
+  --color-warm-400: #efb06c;
+  --color-warm-500: #ea9845;
+  --color-warm-600: #dc7e2f;
+  --color-warm-700: #b66326;
+  --color-warm-800: #925026;
+  --color-warm-900: #764322;
+  --color-warm-950: #402110;
+
+  --color-sage-50: #f4f7f4;
+  --color-sage-100: #e3ebe3;
+  --color-sage-200: #c7d7c8;
+  --color-sage-300: #a0bba2;
+  --color-sage-400: #769a79;
+  --color-sage-500: #567c59;
+  --color-sage-600: #426345;
+  --color-sage-700: #364f38;
+  --color-sage-800: #2d402f;
+  --color-sage-900: #263528;
+  --color-sage-950: #121d14;
+
+  --color-cream-50: #fefdfb;
+  --color-cream-100: #fdf9f0;
+  --color-cream-200: #faf2e0;
+  --color-cream-300: #f5e6c8;
+  --color-cream-400: #eed5a6;
+  --color-cream-500: #e5c084;
+  --color-cream-600: #d4a460;
+  --color-cream-700: #b88545;
+  --color-cream-800: #966c3b;
+  --color-cream-900: #7a5933;
+  --color-cream-950: #412d18;
+
+  --font-sans: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
+}
+
+@layer base {
+  body {
+    @apply bg-warm-50 text-gray-800 antialiased;
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-primary-500 text-white font-medium rounded-xl
+      hover:bg-primary-600 active:bg-primary-700 transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center px-6 py-3 bg-sage-500 text-white font-medium rounded-xl
+      hover:bg-sage-600 active:bg-sage-700 transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border-2 border-primary-300 text-primary-700 font-medium rounded-xl
+      hover:bg-primary-50 active:bg-primary-100 transition-all duration-200;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center px-4 py-2 text-gray-600 font-medium rounded-lg
+      hover:bg-gray-100 active:bg-gray-200 transition-all duration-200;
+  }
+
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-cream-200 overflow-hidden transition-shadow duration-200 hover:shadow-md;
+  }
+
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border border-cream-300 rounded-xl text-gray-800
+      placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-primary-300 focus:border-primary-400 transition-all duration-200;
+  }
+
+  .badge {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold;
+  }
+
+  .badge-primary {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-primary-100 text-primary-700;
+  }
+
+  .badge-sage {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-sage-100 text-sage-700;
+  }
+
+  .badge-warm {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-warm-100 text-warm-700;
+  }
+}
