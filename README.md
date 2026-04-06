@@ -60,12 +60,11 @@ Event-Management-System
 └── README.md
 
 ⚙ Installation & Setup
-1️⃣ Clone the repository
+1️. Clone the repository
 git clone https://github.com/yourusername/event-management-system.git
-2️⃣ Navigate to the project folder
+2️. Navigate to the project folder
 cd event-management-system
-3️⃣ Install dependencies
-
+3️. Install dependencies
 Frontend
 
 cd client
@@ -75,7 +74,8 @@ Backend
 
 cd server
 npm install
-4️⃣ Configure Environment Variables
+
+4️. Configure Environment Variables
 
 Create a .env file in the server folder.
 
@@ -86,7 +86,8 @@ MONGO_URI=your_mongodb_connection
 JWT_SECRET=your_secret_key
 EMAIL_USER=your_email
 EMAIL_PASS=your_email_password
-5️⃣ Run the application
+
+5️. Run the application
 
 Start backend
 
